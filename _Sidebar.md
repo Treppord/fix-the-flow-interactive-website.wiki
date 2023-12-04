@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Homea](Home)
 * [Analyseren](Analyseren)
 * [Ontwerpen](Ontwerpen)
 * [Bouwen](Bouwen)
