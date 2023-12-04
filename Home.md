@@ -31,18 +31,7 @@ Dit is een webapplicatie voor een boekingssysteem en een beheerder (manager) om 
 3. **Navigatie:**
    - Er is een navigatieknop om eenvoudig tussen het boekingssysteem en de beheerder te schakelen.
 
-## Veelgestelde Vragen (FAQ)
-
-1. **Hoe kan ik een boeking annuleren?**
-   - Neem contact op met de beheerder via het verstrekte e-mailadres.
-
-2. **Hoe kan ik mijn gegevens bewerken?**
-   - Neem contact op met de beheerder voor eventuele wijzigingen.
-
-## Contact
-
-Voor verdere vragen of ondersteuning kunt u contact opnemen met de beheerder van het boekingssysteem.
 
 ---
 
-**Let op:** Deze webapplicatie is bedoeld voor demonstratiedoeleinden en opslag van gegevens is tijdelijk. Raadpleeg de beheerder voor meer informatie.
+**Let op:** Deze webapplicatie is bedoeld voor demonstratiedoeleinden en opslag van gegevens is tijdelijk.
